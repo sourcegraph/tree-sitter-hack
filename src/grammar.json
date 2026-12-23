@@ -1,4 +1,5 @@
 {
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/grammar.schema.json",
   "name": "hack",
   "word": "identifier",
   "rules": {
@@ -7803,6 +7804,10 @@
         {
           "type": "STRING",
           "value": "private"
+        },
+        {
+          "type": "STRING",
+          "value": "internal"
         }
       ]
     },
@@ -8865,5 +8870,6 @@
     "_expression",
     "_literal",
     "_type"
-  ]
+  ],
+  "reserved": {}
 }
